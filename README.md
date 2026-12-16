@@ -71,4 +71,4 @@ I designed, built, deployed and sell Ateeq on my own. The idea came from working
 
 **Ismail Ali Mansour**, Full Stack Developer, Cairo
 
-[LinkedIn](https://www.linkedin.com/in/ismail-ali-3a3888202) · [GitHub](https://github.com/ismailAlii) · Ismail.ali.mans@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ismail-ali-mansour) · [GitHub](https://github.com/ismailAlii) · Ismail.ali.mans@gmail.com
